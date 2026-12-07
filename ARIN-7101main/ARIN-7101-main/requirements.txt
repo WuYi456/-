@@ -1,0 +1,11 @@
+# ARIN 7101 Phase 1. Python >= 3.12.
+# numpy==2.5.4 wheels start at CPython 3.12.
+# torch==2.15.0, matplotlib==3.11.2, and pillow==13.0.0 wheels start at CPython 3.11.
+# Tested with torch 2.15.0 and torchvision 0.29.2.
+# CPU-only wheels are smaller and are enough for prepare / EDA:
+#   pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.4
+matplotlib==3.11.2
+pillow==13.0.0
+torch==2.15.0
+torchvision==0.29.2

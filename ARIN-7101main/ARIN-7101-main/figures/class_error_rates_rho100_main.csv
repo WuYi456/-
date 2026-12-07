@@ -1,0 +1,41 @@
+method,class_index,class_name,group,support,errors,error_rate,f1
+Baseline CE,0,airplane,head,1000,118,0.118,0.6159217877094972
+Baseline CE,1,automobile,head,1000,40,0.04,0.760998810939358
+Baseline CE,2,bird,head,1000,107,0.107,0.5440146207736826
+Baseline CE,3,cat,mid,1000,504,0.504,0.5215562565720294
+Baseline CE,4,deer,mid,1000,472,0.472,0.642726719415703
+Baseline CE,5,dog,mid,1000,372,0.372,0.5966745843230403
+Baseline CE,6,frog,mid,1000,465,0.465,0.6662515566625156
+Baseline CE,7,horse,tail,1000,682,0.682,0.47216035634743875
+Baseline CE,8,ship,tail,1000,756,0.756,0.3907125700560448
+Baseline CE,9,truck,tail,1000,553,0.553,0.6048714479025711
+Label smoothing (eps=0.1),0,airplane,head,1000,62,0.062,0.6148803670927565
+Label smoothing (eps=0.1),1,automobile,head,1000,51,0.051,0.8163440860215053
+Label smoothing (eps=0.1),2,bird,head,1000,97,0.097,0.5291532376208614
+Label smoothing (eps=0.1),3,cat,mid,1000,471,0.471,0.5550891920251836
+Label smoothing (eps=0.1),4,deer,mid,1000,499,0.499,0.599640933572711
+Label smoothing (eps=0.1),5,dog,mid,1000,422,0.422,0.6198391420911528
+Label smoothing (eps=0.1),6,frog,mid,1000,439,0.439,0.677536231884058
+Label smoothing (eps=0.1),7,horse,tail,1000,604,0.604,0.559322033898305
+Label smoothing (eps=0.1),8,ship,tail,1000,853,0.853,0.25609756097560976
+Label smoothing (eps=0.1),9,truck,tail,1000,488,0.488,0.6610716591349257
+Dropout CE (p=0.3),0,airplane,head,1000,65,0.065,0.6589147286821705
+Dropout CE (p=0.3),1,automobile,head,1000,42,0.042,0.8377787494534324
+Dropout CE (p=0.3),2,bird,head,1000,185,0.185,0.6752278376139188
+Dropout CE (p=0.3),3,cat,mid,1000,353,0.353,0.5485375158965663
+Dropout CE (p=0.3),4,deer,mid,1000,383,0.383,0.6832779623477298
+Dropout CE (p=0.3),5,dog,mid,1000,298,0.298,0.6049116760017234
+Dropout CE (p=0.3),6,frog,mid,1000,412,0.412,0.6991676575505351
+Dropout CE (p=0.3),7,horse,tail,1000,700,0.7,0.456968773800457
+Dropout CE (p=0.3),8,ship,tail,1000,536,0.536,0.6207357859531772
+Dropout CE (p=0.3),9,truck,tail,1000,546,0.546,0.6114478114478115
+"R-Drop (alpha=1, p=0.3)",0,airplane,head,1000,64,0.064,0.6046511627906976
+"R-Drop (alpha=1, p=0.3)",1,automobile,head,1000,95,0.095,0.8105687416032243
+"R-Drop (alpha=1, p=0.3)",2,bird,head,1000,204,0.204,0.6655518394648829
+"R-Drop (alpha=1, p=0.3)",3,cat,mid,1000,534,0.534,0.5087336244541485
+"R-Drop (alpha=1, p=0.3)",4,deer,mid,1000,251,0.251,0.7006548175865295
+"R-Drop (alpha=1, p=0.3)",5,dog,mid,1000,306,0.306,0.6479925303454716
+"R-Drop (alpha=1, p=0.3)",6,frog,mid,1000,496,0.496,0.6461538461538462
+"R-Drop (alpha=1, p=0.3)",7,horse,tail,1000,432,0.432,0.6674500587544065
+"R-Drop (alpha=1, p=0.3)",8,ship,tail,1000,722,0.722,0.4333593141075604
+"R-Drop (alpha=1, p=0.3)",9,truck,tail,1000,479,0.479,0.6424167694204685

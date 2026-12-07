@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arin7101"
+version = "0.1.0"
+description = "ARIN 7101 CIFAR-10-LT Phase 1 data pipeline"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.4",
+    "matplotlib==3.11.2",
+    "pillow==13.0.0",
+    "torch==2.15.0",
+    "torchvision==0.29.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["arin7101*"]
